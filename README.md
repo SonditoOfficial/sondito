@@ -3,6 +3,7 @@
 A small, fast Windows launcher for the Steam games you already own.
 
 **[Download the latest version](../../releases/latest)**
+<img width="1280" height="640" alt="social-preview" src="https://github.com/user-attachments/assets/511e0afd-3873-4cc2-b677-b491cdb4acd2" />
 
 ## What it does
 - Keeps Steam ready in the background, so games start in 1 to 2 seconds (measured on one laptop, the game's own loading is extra)
